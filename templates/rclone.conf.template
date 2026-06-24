@@ -1,0 +1,11 @@
+[gdrive_dest]
+type = drive
+client_id = YOUR_CLIENT_ID
+client_secret = YOUR_CLIENT_SECRET
+token = YOUR_TARGET_TOKEN_JSON
+
+[gdrive_crypt]
+type = crypt
+remote = gdrive_dest:YourVault
+filename_encryption = standard
+password = XXX_OBSCURED_PASSWORD_XXX
